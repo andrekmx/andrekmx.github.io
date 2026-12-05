@@ -24,10 +24,10 @@ export const profile = {
     'Git',
   ],
 
-  // RASCUNHO: troque pelo seu texto. Dois parágrafos curtos funcionam bem.
+  // Texto do "Sobre". Dois parágrafos curtos funcionam bem.
   about: [
-    'Sou estudante de desenvolvimento e gosto de construir aplicações completas: da modelagem do banco e da API até a interface que a pessoa usa no dia a dia.',
-    'Meus projetos nascem de problemas reais, como organizar a rotina ou dividir as contas com amigos. Busco código claro, interfaces simples e entregar algo que funcione de ponta a ponta.',
+    'Sou estudante de Ciência da Computação na PUCPR e estou aprendendo e aprimorando o desenvolvimento de artefatos com o auxílio de Inteligência Artificial, pois acredito que seja uma tecnologia que veio para ficar. O principal foco desse estudo é cuidar dos pontos sensíveis que o uso desregrado de IA muitas vezes traz para os sistemas.',
+    'Meus projetos nascem de problemas reais, como organizar a rotina ou dividir as contas com amigos. Busco código claro, interfaces simples e entregar algo que funcione de ponta a ponta. E tudo isso da forma mais segura possível.',
   ],
 
   // Foto do "Sobre". Por padrão usa a sua foto do GitHub.
@@ -36,8 +36,8 @@ export const profile = {
 
   links: {
     github: 'https://github.com/andrekmx',
-    linkedin: '', // ex.: 'https://www.linkedin.com/in/seu-usuario'
-    email: '', // ex.: 'voce@exemplo.com'
-    whatsapp: '', // só números com DDI e DDD, ex.: '5511999999999'
+    linkedin: 'https://www.linkedin.com/in/andr%C3%A9-martins-564578346/', // ex.: 'https://www.linkedin.com/in/seu-usuario'
+    email: 'andrevmsouzaj@gmail.com', // ex.: 'voce@exemplo.com'
+    whatsapp: '5541998476468', // só números com DDI (55) e DDD, ex.: '5511999999999'
   },
 }

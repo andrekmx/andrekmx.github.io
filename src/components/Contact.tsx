@@ -8,7 +8,9 @@ export function Contact() {
     links.email && { label: 'e-mail', value: links.email, href: `mailto:${links.email}` },
     links.linkedin && {
       label: 'linkedin',
-      value: links.linkedin.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''),
+      value: decodeURI(links.linkedin)
+        .replace(/^https?:\/\/(www\.)?/, '')
+        .replace(/\/$/, ''),
       href: links.linkedin,
     },
     { label: 'github', value: `github.com/${profile.github}`, href: links.github },
