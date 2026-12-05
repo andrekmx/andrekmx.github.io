@@ -30,6 +30,15 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: 'saldo',
+    name: 'Saldo',
+    windowTitle: 'saldo',
+    description:
+      'Controle de gastos pessoais que importa o CSV do extrato de qualquer banco e descobre sozinho as colunas, o formato das datas e dos valores. Categoriza as transações com regras que aprendem com as correções, mostra gráficos mensais, alertas de orçamento e gastos recorrentes, e exporta para Excel. Os dados ficam só no navegador.',
+    tags: ['React', 'TypeScript', 'Vite', 'Vitest', 'SVG', 'CSV e Excel'],
+    imageAlt: 'Painel do Saldo com receitas e despesas dos últimos 12 meses e gastos por categoria',
+  },
+  {
     slug: 'organiza',
     name: 'organiza',
     windowTitle: 'organiza',
